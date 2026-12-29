@@ -1,0 +1,8 @@
+previous vs bin26
+Old µs/image: median 65.588, trials 65.588 59.732 73.470 72.517 65.570
+New µs/image: median 72.727, trials 78.221 72.727 70.148 65.172 77.589
+Throughput ratio 0.902x, time reduction -10.88%
+previous vs nn24
+Old µs/image: median 61.275, trials 61.853 57.838 61.182 65.876 61.275
+New µs/image: median 68.907, trials 66.058 63.662 73.452 80.256 68.907
+Throughput ratio 0.889x, time reduction -12.46%

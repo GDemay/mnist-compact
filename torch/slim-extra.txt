@@ -1,0 +1,1 @@
+slim.py.gz QMNIST extra 49452/50000 = 98.904%

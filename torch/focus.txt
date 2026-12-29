@@ -1,0 +1,2 @@
+focus.py.gz 849 bytes compressed 1446 raw source bytes 2.8.0+cpu
+MNIST 9922/10000 = 99.220%, 78 errors, 45.624s

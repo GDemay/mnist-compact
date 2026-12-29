@@ -1,0 +1,4 @@
+width	checkpoint	validation_errors_10000	validation_nll	warped_validation_errors_40000	warped_nll	selection_score
+26	s26_7_92	76	0.031511	368	0.034347	88.7997
+28	s28_7_108	85	0.030568	378	0.033918	92.4582
+36	s36_2_80	82	0.028735	346	0.031942	87.4095

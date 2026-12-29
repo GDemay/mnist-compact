@@ -1,0 +1,2 @@
+lite.py.gz 781 bytes compressed 1389 raw source bytes 2.8.0+cpu
+MNIST 9919/10000 = 99.190%, 81 errors, 61.949s

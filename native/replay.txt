@@ -1,0 +1,10 @@
+bin26 reproduced
+bin28 reproduced
+bin36 reproduced
+nn18 reproduced
+nn20 reproduced
+nn22 reproduced
+nn24 reproduced
+nn56 reproduced
+nn60 reproduced
+nn62 reproduced

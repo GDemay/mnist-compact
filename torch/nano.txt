@@ -1,0 +1,2 @@
+nano.py.gz 761 bytes compressed 1443 raw source bytes 2.8.0+cpu
+MNIST 9912/10000 = 99.120%, 88 errors, 61.210s

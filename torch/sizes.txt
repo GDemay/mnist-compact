@@ -1,0 +1,14 @@
+model  gzip  parameters  source_without_codes  gzip_without_codes
+anchor.py.gz 950 937 497 307
+detail.py.gz 891 976 470 289
+edge.py.gz 940 986 484 302
+focus.py.gz 849 976 470 290
+lite.py.gz 781 916 473 289
+mini.py.gz 772 916 473 286
+nano.py.gz 761 976 467 286
+philleo993.py.gz 993 986 585 361
+prune.py.gz 787 916 473 286
+sharp.py.gz 805 976 467 280
+slim.py.gz 812 916 476 294
+speed.py.gz 844 976 464 286
+tiny.py.gz 765 976 467 280

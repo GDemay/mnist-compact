@@ -1,0 +1,2 @@
+mini.py.gz 772 bytes compressed 1389 raw source bytes 2.8.0+cpu
+MNIST 9910/10000 = 99.100%, 90 errors, 52.979s

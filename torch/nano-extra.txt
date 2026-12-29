@@ -1,0 +1,1 @@
+nano.py.gz QMNIST extra 49446/50000 = 98.892%

@@ -1,0 +1,9 @@
+1899 -> 2928 bytes (+54.19%), 2020 embedded bytes at offset 152
+SHA-256 efe2591fb569876faecfb28294d2c02b4ad15632b7c17297a658c88063916c4b
+MNIST old 9917/10000, new 9946/10000, prediction differences 60
+Passed empty input, truncated input and fragmented pipe tests
+Rebuild matches supplied executable: True
+Swap 2 and 7: 2061 predictions changed, all follow the swap
+Identical templates: always 0, 980/10000 correct
+Both controls change only the embedded weights
+Extra QMNIST old 49543/50000, new 49651/50000, prediction differences 306

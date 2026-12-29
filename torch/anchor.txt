@@ -1,0 +1,2 @@
+anchor.py.gz 950 bytes compressed 1434 raw source bytes 2.8.0+cpu
+MNIST 9925/10000 = 99.250%, 75 errors, 62.449s

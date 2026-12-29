@@ -1,0 +1,2 @@
+speed.py.gz 844 bytes compressed 1440 raw source bytes 2.8.0+cpu
+MNIST 9909/10000 = 99.090%, 91 errors, 34.312s

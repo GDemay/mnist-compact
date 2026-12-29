@@ -1,0 +1,1 @@
+anchor.py.gz QMNIST extra 49540/50000 = 99.080%
